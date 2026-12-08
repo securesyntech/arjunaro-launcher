@@ -1,0 +1,15 @@
+{
+  "server": "ArjunaRO",
+  "updated": "2026-12-01T00:00:00Z",
+  "items": [
+    {
+      "tag": "WELCOME",
+      "color": "blue",
+      "title": "Welcome to ArjunaRO",
+      "text": "The server is online. Create your account here in the launcher, then press Play.",
+      "date": "2026-12-01",
+      "link": "https://arjunaro.com",
+      "linkText": "Visit website"
+    }
+  ]
+}

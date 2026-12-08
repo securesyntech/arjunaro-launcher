@@ -1,0 +1,15 @@
+{
+  "repository": "https://arjunaro.com/launcher/",
+  "channel": "live",
+  "server": "https://play.arjunaro.com:443",
+  "serverName": "ArjunaRO",
+  "language": "en",
+  "website": "https://arjunaro.com",
+  "discord": "https://discord.arjunaro.com/join",
+  "facebook": "https://www.facebook.com/groups/arjunaro",
+  "statusUrl": "https://arjunaro.com/launcher/status.json",
+  "accountApi": "https://arjunaro.com/api/arjuna/",
+  "supportUrl": "https://arjunaro.com/support",
+  "forgotPasswordUrl": "https://arjunaro.com/support#password",
+  "tunnels": []
+}

@@ -1,0 +1,10 @@
+{
+  "repository": "http://127.0.0.1:5380/",
+  "channel": "live",
+  "server": "http://127.0.0.1:5380",
+  "serverName": "My RO3 Server",
+  "language": "en",
+  "website": "https://myserver.com",
+  "discord": "https://discord.gg/your-invite",
+  "tunnels": []
+}

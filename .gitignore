@@ -1,0 +1,36 @@
+## Build and output directories
+bin/
+obj/
+dist/
+runtimes/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## IDE files
+.vs/
+.vscode/
+.idea/
+
+## Logs and diagnostics
+*.log
+*.tmp
+*.bak
+*.cache
+
+## Release archives
+*.zip
+*.7z
+*.rar
+
+## Built from RO3Emu source (see lib/README.md); never commit the binary
+lib/*.dll
+
+## Brand artwork stays private (kept in the local build folder only)
+brand/*.png
+brand/*.jpg
+brand/*.ico
+
